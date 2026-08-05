@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Source Serif 4", ui-serif, serif;
+  --font-sans: "Inter", ui-sans-serif, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ink-950 text-slate-200 antialiased selection:bg-signal/30 selection:text-white;
+}
+
+.dark body {
+  @apply bg-ink-950 text-slate-200;
+}
+
+/* light mode overrides */
+:root:not(.dark) body {
+  @apply bg-paper text-ink-950;
+}
+
+.docket {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.grid-bg {
+  background-image: theme("backgroundImage.grid");
+  background-size: 48px 48px;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #5b8cff;
+  outline-offset: 3px;
+}
