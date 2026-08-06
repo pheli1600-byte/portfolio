@@ -8,30 +8,30 @@
  */
 
 export const siteConfig = {
-  name: "Your Name",
-  role: "Data Science Student & Software Engineer",
+  name: "Heli Patel",
+  role: "Data Science Student & Aspiring Software Engineer",
   tagline:
     "Building software that survives contact with real data, real users, and real edge cases.",
   location: "United States",
   email: "you@example.com",
 
   github: {
-    username: "your-github-username",
+    username: "pheli1600-byte",
   },
 
   social: {
-    github: "https://github.com/your-github-username",
-    linkedin: "https://linkedin.com/in/your-linkedin",
-    email: "mailto:you@example.com",
+    github: "https://github.com/pheli1600-byte",
+    linkedin: "https://linkedin.com/in/helipatel106",
+    email: "mailto:p.heli1600@gmail.com",
   },
 
   resumeUrl: "/resume.pdf",
 
   seo: {
-    siteUrl: "https://yourdomain.com",
-    defaultTitle: "Your Name — Software Engineer & Data Scientist",
+    siteUrl: "https://portfolio-lime-three-2j31vd32zm.vercel.app",
+    defaultTitle: "Heli Patel — Aspiring Software Engineer & Data Scientist",
     defaultDescription:
-      "Portfolio of Your Name: production-grade software across data science, machine learning, distributed systems, and legal & financial technology.",
+      "Portfolio of Heli: production-grade software across data science, machine learning, distributed systems, and legal & financial technology.",
   },
 } as const;
 
