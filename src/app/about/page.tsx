@@ -20,9 +20,11 @@ export default function AboutPage() {
           generic ML demos.
         </p>
         <p>
-          Replace this paragraph with 2-3 sentences about how you actually work —
-          the kind of problems you gravitate toward, and one specific thing
-          you've learned building the projects in this portfolio.
+          I enjoy building projects that combine programming with real-world applications 
+          instead of creating models for the sake of using machine learning. Working on these 
+          projects has taught me that writing clean, maintainable code and designing intuitive user experiences 
+          are just as important as making something technically impressive. I'm always looking for opportunities 
+          to learn new technologies while building software that's practical, thoughtful, and useful.
         </p>
       </div>
     </div>
