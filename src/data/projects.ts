@@ -67,7 +67,7 @@ export const projects: Project[] = [
       "Exportable analysis suitable for a regulatory filing appendix",
     ],
     stack: ["Python", "Plotly", "Next.js", "TypeScript"],
-    status: "planned",
+    status: "live",
   },
   {
     repoName: "legal-research-assistant",
