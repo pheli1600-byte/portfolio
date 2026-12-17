@@ -46,7 +46,7 @@ export const experience: TimelineEntry[] = [
     start: "Feb 2026",
     end: "Present",
     bullets: [
-      "Wrote a paper for the Spring 2026 edition on the ethics of patient data privacy and the gaps in HIPAA protections as health records move online",
+      "Published a paper in the Spring 2026 edition on the ethics of patient data privacy and the gaps in HIPAA protections as health records move online",
     ],
   },
 ];
@@ -66,7 +66,7 @@ export const education: EducationEntry[] = [
     end: "Expected May 2028",
     details: [
       "GPA: 3.6 / 4.0",
-      "Relevant coursework: Intermediate Microeconomics, Data 101, Inferential Statistics for Data Science, Information Visualization, Calculus I & II",
+      "Relevant coursework: Intermediate Microeconomics, Econometrics (Spring 2027), Data 101, Inferential Statistics for Data Science, Information Visualization, Calculus I & II",
       "Activities: Rutgers Pre-Law Society (inducted member), Women in Data Science at Rutgers",
     ],
   },
