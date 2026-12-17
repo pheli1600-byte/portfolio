@@ -5,10 +5,10 @@ import { siteConfig } from "@/lib/config";
 
 const ticker = [
   "HHI: 2,340 → 3,110 post-merger",
-  "ANOMALY SCORE: 0.87 — flagged",
-  "CLAUSE 14(b): non-standard indemnity",
-  "FORECAST MAPE: 4.2%",
-  "ENTITY RESOLUTION: 3 aliases merged",
+  "ΔHHI: +770 — exceeds 100-point threshold",
+  "2023 GUIDELINES: presumption triggered",
+  "COMBINED SHARE: 34% — above 30% test",
+  "2010 GUIDELINES: highly concentrated",
 ];
 
 export function Hero() {
@@ -54,7 +54,7 @@ export function Hero() {
           <div className="flex items-center gap-2 border-b border-white/5 px-4 py-2">
             <span className="h-2 w-2 rounded-full bg-signal" />
             <span className="docket text-[10px] uppercase text-slate-500">
-              live signal — sample output from projects above
+              live signal — sample output from the merger simulator
             </span>
           </div>
           <div className="overflow-hidden whitespace-nowrap py-3">

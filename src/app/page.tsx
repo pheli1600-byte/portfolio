@@ -53,7 +53,7 @@ export default async function HomePage() {
         <SectionHeading
           docket="EXHIBIT A"
           title="Selected work"
-          description="Ten projects spanning legal technology, financial systems, economics, and applied ML. Built one at a time, each to production standard."
+          description="Projects at the intersection of data, economics, and law, each built with tests and documentation."
         />
         <div className="grid gap-6 md:grid-cols-3">
           {featured.map((p, i) => (
@@ -65,7 +65,7 @@ export default async function HomePage() {
             href="/projects"
             className="docket inline-flex items-center gap-1 text-sm text-signal-soft hover:text-white"
           >
-            View all ten projects <ArrowUpRight size={14} />
+            View all projects <ArrowUpRight size={14} />
           </Link>
         </div>
       </section>

@@ -15,7 +15,7 @@ export default function EducationPage() {
             className="rounded-lg border border-white/10 bg-ink-900/60 p-6"
           >
             <p className="docket text-xs text-slate-500">
-              {entry.start} — {entry.end}
+              {entry.start ? `${entry.start} — ${entry.end}` : entry.end}
             </p>
             <h3 className="mt-1 font-display text-xl text-white">{entry.institution}</h3>
             <p className="text-sm text-slate-400">{entry.degree}</p>

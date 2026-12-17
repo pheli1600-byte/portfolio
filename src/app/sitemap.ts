@@ -11,7 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/education",
     "/resume",
     "/contact",
-    "/blog",
   ];
 
   return routes.map((route) => ({

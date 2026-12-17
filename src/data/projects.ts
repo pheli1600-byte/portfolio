@@ -17,7 +17,92 @@ export interface Project {
   status: "planned" | "in-progress" | "live";
 }
 
-export const projects: Project[] = [
+const allProjects: Project[] = [
+  {
+    repoName: "antitrust-market-analysis",
+    title: "Antitrust Market Analysis Platform",
+    category: ["Economics", "Legal Tech"],
+    oneLiner:
+      "Interactive HHI calculator and merger screen under the 2023 and 2010 DOJ/FTC Merger Guidelines.",
+    problem:
+      "Checking whether a merger crosses the agencies' concentration thresholds is usually done by hand in static spreadsheets.",
+    approach: [
+      "Live HHI calculator with editable market shares and a pie-chart breakdown",
+      "Two-firm merger screen showing pre/post HHI and the change in HHI (2ab)",
+      "Toggle between the 2023 and 2010 guideline thresholds and presumptions",
+      "Unit-tested core logic and a methodology page citing the guidelines",
+    ],
+    stack: ["TypeScript", "Next.js", "React", "Vitest"],
+    status: "live",
+  },
+  {
+    repoName: "merger-price-simulator",
+    title: "Merger Price-Effects Simulator",
+    category: ["Economics", "Legal Tech"],
+    oneLiner:
+      "Predicts how much prices rise after a merger using estimated demand and a Bertrand pricing model.",
+    problem:
+      "HHI shows a market is concentrated but not how much prices will go up. Antitrust economists answer that with merger simulation.",
+    approach: [
+      "Logit demand estimated by 2SLS with product fixed effects on 2,256 cereal product-markets",
+      "Marginal costs recovered from firms' pricing first-order conditions",
+      "Post-merger Bertrand-Nash prices solved for all 94 markets and every firm pair",
+      "HHI, GUPPI, consumer surplus and cost-efficiency scenarios compared side by side",
+    ],
+    stack: ["Python", "NumPy", "SciPy", "pandas", "Streamlit"],
+    status: "live",
+  },
+  {
+    repoName: "auction-simulator",
+    title: "Auction Simulator",
+    category: ["Economics"],
+    oneLiner:
+      "Monte Carlo simulation of first-price, second-price, English and Dutch auctions, checked against auction theory.",
+    problem:
+      "Sellers choose auction rules and reserve prices, but which earns more depends on how bidders behave.",
+    approach: [
+      "Four auction formats behind one Java interface, each with its equilibrium bidding strategy",
+      "Reproduces the Revenue Equivalence Theorem across 2 to 10 bidders",
+      "Reserve-price sweep recovers the optimal reserve and its efficiency cost",
+      "Risk-averse bidders break equivalence; 18 JUnit tests verify results against theory",
+    ],
+    stack: ["Java", "Maven", "JUnit"],
+    status: "live",
+  },
+  {
+    repoName: "economic-shock-simulator",
+    title: "Economic Shock Simulator",
+    category: ["Economics"],
+    oneLiner:
+      "Interactive New Keynesian model showing how rate hikes, supply shocks and demand booms move GDP, inflation and unemployment.",
+    problem:
+      "Macroeconomic intuition is hard to build without a hands-on model connecting interest rates, inflation, output and employment.",
+    approach: [
+      "Three-equation New Keynesian model (IS curve, Phillips curve, Taylor rule)",
+      "Solved exactly by the method of undetermined coefficients",
+      "Preset scenarios and sliders for shocks and central-bank aggressiveness",
+      "Shows the supply-shock trade-off, the divine coincidence and the Taylor principle",
+    ],
+    stack: ["Python", "NumPy", "Plotly", "Streamlit"],
+    status: "live",
+  },
+  {
+    repoName: "energy-demand-forecasting",
+    title: "Day-Ahead Energy Demand Forecasting",
+    category: ["Data Systems", "AI/ML"],
+    oneLiner:
+      "Forecasts tomorrow's hourly electricity demand in Victoria, Australia from 3 years of real grid and weather data.",
+    problem:
+      "Grid operators schedule power plants a day ahead, and errors are most costly during heatwave peaks.",
+    approach: [
+      "Leak-free day-ahead features: calendar, heating/cooling degrees, 24h and 168h lags",
+      "Seasonal-naive benchmark vs. linear regression vs. gradient boosting",
+      "Out-of-sample backtest on all of 2014: 2.9% MAPE, 59% better than the benchmark",
+      "Error analysis shows tree models fail to extrapolate in record heat",
+    ],
+    stack: ["Python", "pandas", "scikit-learn", "Streamlit"],
+    status: "live",
+  },
   {
     repoName: "contract-risk-analyzer",
     title: "AI Contract Risk Analyzer",
@@ -53,23 +138,6 @@ export const projects: Project[] = [
     status: "planned",
   },
   {
-    repoName: "antitrust-market-analysis",
-    title: "Antitrust Market Analysis Platform",
-    category: ["Economics", "Legal Tech"],
-    oneLiner:
-      "Interactive HHI and merger-simulation tooling for competitive market analysis.",
-    problem:
-      "Assessing merger impact requires modeling market concentration shifts, which is usually done in static spreadsheets.",
-    approach: [
-      "HHI calculator with live market-share inputs",
-      "Pre/post-merger concentration simulation",
-      "Competitive effects visualizations across market segments",
-      "Exportable analysis suitable for a regulatory filing appendix",
-    ],
-    stack: ["Python", "Plotly", "Next.js", "TypeScript"],
-    status: "live",
-  },
-  {
     repoName: "legal-research-assistant",
     title: "AI Legal Research Assistant",
     category: ["Legal Tech", "AI/ML"],
@@ -103,22 +171,6 @@ export const projects: Project[] = [
     status: "planned",
   },
   {
-    repoName: "economic-shock-simulator",
-    title: "Economic Shock Simulator",
-    category: ["Economics"],
-    oneLiner:
-      "An interactive macro model for exploring how rate, inflation, and trade shocks propagate.",
-    problem:
-      "Macroeconomic intuition is hard to build without a hands-on model connecting interest rates, inflation, GDP, and employment.",
-    approach: [
-      "Simplified structural macro model (IS-LM / Phillips curve inspired)",
-      "Interactive shock inputs (rate change, supply shock, demand shock)",
-      "Dashboard visualizing propagation across GDP, employment, and trade balance",
-    ],
-    stack: ["Python", "NumPy", "Plotly", "Next.js"],
-    status: "planned",
-  },
-  {
     repoName: "supply-chain-intelligence",
     title: "Smart Supply Chain Intelligence Platform",
     category: ["Data Systems", "AI/ML"],
@@ -132,22 +184,6 @@ export const projects: Project[] = [
       "Logistics optimization recommendations under constraints",
     ],
     stack: ["Python", "Kafka", "scikit-learn", "React"],
-    status: "planned",
-  },
-  {
-    repoName: "energy-demand-forecasting",
-    title: "Energy Demand Forecasting Platform",
-    category: ["Data Systems", "AI/ML"],
-    oneLiner:
-      "Weather-aware time-series forecasting for regional energy demand.",
-    problem:
-      "Grid operators need demand forecasts that account for weather volatility, not just historical seasonality.",
-    approach: [
-      "Weather API integration as exogenous forecasting features",
-      "Time-series forecasting models (e.g. gradient boosted trees vs. seasonal baselines)",
-      "Interactive dashboard for forecast vs. actual and optimization scenarios",
-    ],
-    stack: ["Python", "pandas", "Prophet/XGBoost", "Next.js"],
     status: "planned",
   },
   {
@@ -183,3 +219,9 @@ export const projects: Project[] = [
     status: "planned",
   },
 ];
+
+/**
+ * Only projects that are actually built are shown on the site.
+ * To show one again later, set its status to "in-progress" or "live".
+ */
+export const projects: Project[] = allProjects.filter((p) => p.status !== "planned");

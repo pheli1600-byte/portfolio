@@ -9,11 +9,11 @@
 
 export const siteConfig = {
   name: "Heli Patel",
-  role: "Data Science Student & Aspiring Software Engineer",
+  role: "Data Science & Economics Student",
   tagline:
-    "Building software that survives contact with real data, real users, and real edge cases.",
-  location: "United States",
-  email: "you@example.com",
+    "Building data tools for economics, antitrust, and markets.",
+  location: "New Jersey",
+  email: "p.heli1600@gmail.com",
 
   github: {
     username: "pheli1600-byte",
@@ -28,10 +28,10 @@ export const siteConfig = {
   resumeUrl: "/resume.pdf",
 
   seo: {
-    siteUrl: "https://portfolio-lime-three-2j31vd32zm.vercel.app",
-    defaultTitle: "Heli Patel — Aspiring Software Engineer & Data Scientist",
+    siteUrl: "https://portfolio-hail4.vercel.app",
+    defaultTitle: "Heli Patel — Data Science & Economics",
     defaultDescription:
-      "Portfolio of Heli: production-grade software across data science, machine learning, distributed systems, and legal & financial technology.",
+      "Portfolio of Heli Patel, a Data Science and Economics student at Rutgers: merger simulation, antitrust screening, forecasting, auctions, and macro models.",
   },
 } as const;
 

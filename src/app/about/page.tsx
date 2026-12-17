@@ -9,15 +9,12 @@ export default function AboutPage() {
       <SectionHeading docket="PREAMBLE" title="About" />
       <div className="space-y-4 text-slate-300">
         <p>
-          {/* Replace this with your real bio. Keep it specific: what you build,
-              why, and what you're headed toward. Avoid generic "passionate about
-              technology" language — say what you actually did and learned. */}
-          I'm a second-year Data Science student with a Quantitative Economics
-          minor, building software at the intersection of data systems, finance,
-          and law. Long-term, I'm working toward practicing law in technology,
-          antitrust, and financial regulation — which is why several of the
-          projects here are legal-tech and market-analysis tools rather than
-          generic ML demos.
+          I'm a Data Science and Economics student at Rutgers University–New Brunswick. I build
+          tools that apply data and economic models to real questions about markets: how a merger
+          changes prices, how an auction should be designed, how the economy responds to shocks.
+          Long-term, I'm working toward practicing law in antitrust, technology, and financial
+          regulation, which is why most of the projects here are economics and market-analysis
+          tools rather than generic ML demos.
         </p>
         <p>
           I enjoy building projects that combine programming with real-world applications 

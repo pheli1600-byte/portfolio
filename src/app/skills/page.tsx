@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { SectionHeading } from "@/components/section-heading";
-import { SkillsChart } from "@/components/skills-chart";
 import { skillGroups } from "@/data/skills";
 
 export const metadata: Metadata = { title: "Skills" };
@@ -10,8 +9,8 @@ export default function SkillsPage() {
     <div className="mx-auto max-w-6xl px-6 py-20">
       <SectionHeading
         docket="SCHEDULE B"
-        title="Skills by domain"
-        description="Self-assessed proficiency, grouped the way I actually use these tools together."
+        title="Skills"
+        description="Tools and methods I've used in my coursework and projects."
       />
       <div className="grid gap-8 md:grid-cols-2">
         {skillGroups.map((group) => (
@@ -19,7 +18,16 @@ export default function SkillsPage() {
             <h3 className="docket mb-4 text-xs uppercase tracking-wide text-slate-400">
               {group.domain}
             </h3>
-            <SkillsChart skills={group.skills} />
+            <ul className="flex flex-wrap gap-2">
+              {group.skills.map((s) => (
+                <li
+                  key={s}
+                  className="rounded-full border border-white/10 px-3 py-1 text-sm text-slate-300"
+                >
+                  {s}
+                </li>
+              ))}
+            </ul>
           </div>
         ))}
       </div>

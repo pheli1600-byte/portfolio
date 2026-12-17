@@ -7,18 +7,46 @@ export interface TimelineEntry {
   bullets: string[];
 }
 
-// Placeholder entries — replace with your real roles. Keep bullets
-// outcome-first ("reduced X by Y%") rather than task lists.
 export const experience: TimelineEntry[] = [
   {
-    organization: "Your Company / Lab",
-    title: "Your Role",
-    start: "Month Year",
+    organization: "Rutgers University Learning Centers",
+    title: "Undergraduate Course Assistant",
+    start: "Sept 2026",
     end: "Present",
-    location: "City, State",
+    location: "New Brunswick, NJ",
     bullets: [
-      "Replace with a concrete, outcome-first accomplishment.",
-      "Replace with a second accomplishment, ideally with a number.",
+      "Evaluate student essays for Principles of Literary Studies and write feedback on argument structure, use of evidence, and clarity",
+      "Coach students one-on-one on building and defending written arguments",
+    ],
+  },
+  {
+    organization: "Private Statistics Tutor",
+    title: "Statistics Tutor",
+    start: "May 2026",
+    end: "Present",
+    location: "Freehold, NJ",
+    bullets: [
+      "Tutor college students in intro statistics: probability, distributions, hypothesis testing, and inference",
+      "Design custom practice problems and adapt explanations to each student's learning style",
+    ],
+  },
+  {
+    organization: "Jay Vaingankar for Congress",
+    title: "Campaign Intern",
+    start: "Feb 2026",
+    end: "Present",
+    bullets: [
+      "Analyzed voter engagement patterns and the reach of campaign messaging to help the team decide where to focus outreach",
+      "Supported constituent outreach, canvassing strategy, and community events for a U.S. House race",
+    ],
+  },
+  {
+    organization: "Rutgers Undergraduate Law Review",
+    title: "External Submission Writer",
+    start: "Feb 2026",
+    end: "Present",
+    bullets: [
+      "Wrote a paper for the Spring 2026 edition on the ethics of patient data privacy and the gaps in HIPAA protections as health records move online",
     ],
   },
 ];
@@ -26,20 +54,20 @@ export const experience: TimelineEntry[] = [
 export interface EducationEntry {
   institution: string;
   degree: string;
-  start: string;
+  start?: string;
   end: string;
   details: string[];
 }
 
 export const education: EducationEntry[] = [
   {
-    institution: "Your University",
-    degree: "B.S. in Data Science, Minor in Quantitative Economics",
-    start: "Year",
-    end: "Expected Year",
+    institution: "Rutgers University–New Brunswick",
+    degree: "B.S. in Data Science and Economics",
+    end: "Expected May 2028",
     details: [
-      "Relevant coursework: replace with your actual courses.",
-      "Clubs / organizations: replace as applicable.",
+      "GPA: 3.6 / 4.0",
+      "Relevant coursework: Intermediate Microeconomics, Data 101, Inferential Statistics for Data Science, Information Visualization, Calculus I & II",
+      "Activities: Rutgers Pre-Law Society (inducted member), Women in Data Science at Rutgers",
     ],
   },
 ];
